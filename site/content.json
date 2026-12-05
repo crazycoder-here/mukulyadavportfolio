@@ -1,6 +1,6 @@
 {
  "owner": "crazycoder-here",
- "fetchedAt": "2026-11-26T05:17:46.089Z",
+ "fetchedAt": "2026-12-05T08:56:26.420Z",
  "about": {
   "repo": "crazycoder-here",
   "lines": [
@@ -79,6 +79,72 @@
     "Built with Python · LLM APIs · Faster Whisper · Voice AI",
     "",
     "[Visit](https://github.com/crazycoder-here)"
+   ]
+  },
+  {
+   "repo": "jollyrx",
+   "url": "https://jollyrx.vercel.app",
+   "description": "A B2B pharma manufacturing marketplace — certified plants listed as masked nodes, quote-only ordering.",
+   "tag": "Web Platform · Zoho Creator · Zoho Commerce",
+   "stars": null,
+   "language": "Zoho Creator",
+   "pushed": null,
+   "forks": null,
+   "watchers": null,
+   "issues": null,
+   "license": null,
+   "created": null,
+   "branch": "main",
+   "commits": null,
+   "files": null,
+   "counts": {},
+   "facts": [
+    [
+     "type",
+     "Web Platform"
+    ],
+    [
+     "status",
+     "live"
+    ],
+    [
+     "backend",
+     "Zoho Creator"
+    ],
+    [
+     "store",
+     "Zoho Commerce"
+    ],
+    [
+     "since",
+     "Dec 2026"
+    ]
+   ],
+   "github": null,
+   "stack": [
+    "Zoho Creator",
+    "Zoho Commerce",
+    "HTML/CSS",
+    "JavaScript"
+   ],
+   "images": [],
+   "lines": [
+    "# JollyRx",
+    "",
+    "",
+    "### A B2B pharma manufacturing marketplace — certified plants listed as masked nodes, quote-only ordering.",
+    "",
+    "JollyRx connects pharma brands with certified third-party manufacturers",
+    "without exposing plant identities: plants appear as masked nodes with dosage",
+    "form, certification and MOQ, prices stay hidden, and buyers send quote",
+    "requests (RFQs) instead of ordering. The Zoho Creator backend scores every",
+    "lead automatically by order quantity and tracks demand on a dashboard; the",
+    "storefront runs on Zoho Commerce in quote-only mode, and the landing page is",
+    "wired to the live RFQ form and store.",
+    "",
+    "Built with Zoho Creator · Zoho Commerce · HTML/CSS · JavaScript",
+    "",
+    "[Visit](https://jollyrx.vercel.app)"
    ]
   },
   {
