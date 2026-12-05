@@ -86,6 +86,43 @@
       ]
     },
     {
+      "name": "JollyRx",
+      "tag": "Web Platform · Zoho Creator · Zoho Commerce",
+      "desc": "A B2B pharma manufacturing marketplace — certified plants listed as masked nodes, quote-only ordering.",
+      "long": "JollyRx connects pharma brands with certified third-party manufacturers without exposing plant identities: plants appear as masked nodes with dosage form, certification and MOQ, prices stay hidden, and buyers send quote requests (RFQs) instead of ordering. The Zoho Creator backend scores every lead automatically by order quantity and tracks demand on a dashboard; the storefront runs on Zoho Commerce in quote-only mode, and the landing page is wired to the live RFQ form and store.",
+      "githubRepo": "",
+      "shots": [],
+      "stack": [
+        "Zoho Creator",
+        "Zoho Commerce",
+        "HTML/CSS",
+        "JavaScript"
+      ],
+      "url": "https://jollyrx.vercel.app",
+      "facts": [
+        [
+          "type",
+          "Web Platform"
+        ],
+        [
+          "status",
+          "live"
+        ],
+        [
+          "backend",
+          "Zoho Creator"
+        ],
+        [
+          "store",
+          "Zoho Commerce"
+        ],
+        [
+          "since",
+          "Dec 2026"
+        ]
+      ]
+    },
+    {
       "name": "StayUp",
       "tag": "App · Flutter · Supabase",
       "desc": "A hostel attendance app with a live build and a Supabase backend.",
