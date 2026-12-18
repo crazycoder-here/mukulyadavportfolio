@@ -338,7 +338,6 @@ export function createWheel(host, { items, days, palettes = [], stack = null, wo
     const img = make("img");
     img.alt = "";
     img.decoding = "async";
-    img.loading = "lazy";
     img.draggable = false;
     if (item.src) img.src = item.src;
     const cap = make("span", "wheel-cap", item.label);

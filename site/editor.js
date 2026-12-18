@@ -1,7 +1,7 @@
 import { createArchive } from "./archive.js";
 import { createWatch } from "./watch.js";
 import { createBar } from "./bar.js";
-import { createWheel } from "./wheel.js";
+import { createWheel } from "./wheel.js?v=20261219";
 import { createTerminal } from "./terminal.js";
 import { createBlueprint } from "./blueprint.js";
 import { createTips } from "./tip.js";
@@ -31,7 +31,7 @@ const barHost = $(".bar");
 const cmdNode = $(".bar .cmd");
 
 const load = (url) =>
-  fetch(url).then((response) => {
+  fetch(url, { cache: "no-cache" }).then((response) => {
     if (!response.ok) throw new Error(`${url}: ${response.status}`);
     return response.json();
   });
