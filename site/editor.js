@@ -147,7 +147,6 @@ const entries = [
   { id: "about", label: "whoami", kind: "about", tile: "about" },
   ...projectEntries.filter((entry) => !entry.parent),
   { id: "work", label: "work/", kind: "work", tile: "work" },
-  { id: "talks", label: "talks/", kind: "talks", tile: "talks" },
   ...(childrenOf("more").length ? [{ id: "more", label: "more/", kind: "more" }] : []),
   ...(stack ? [{ id: "stack", label: "stack/", kind: "stack", tile: "stack" }] : []),
   { id: "themes", label: "themes/", kind: "themes", tile: "themes" },
@@ -338,7 +337,6 @@ function journeyBlock() {
       { segments: ["// the build so far — every line below is real, shipped work"], className: "t-dim" },
       { segments: [" "] },
       row("oct 2026", "● ", "ORBIT goes live — a voice-first autonomous AI agent"),
-      row("", "│ ", "phone calls live — ORBIT talks on real phone calls", true),
       row("", "│ ", "StayUp ships — hostel attendance app, live build + Supabase backend", true),
       { segments: [" "] },
       row("nov 2026", "● ", "ORBIT crosses 110+ tools — an understanding-based gate, no wake word"),
@@ -488,40 +486,6 @@ function workSpec() {
   };
 }
 
-function talksSpec() {
-  const list = content.talks || [];
-  const out = list.flatMap((talk) => [
-    { segments: [[talk.when.padEnd(10), "t-dim"], talk.url ? [talk.name, "", talk.url] : [talk.name, "t-key"], ["  · " + talk.place, "t-dim"]] },
-    { segments: [[" ".repeat(10)], [talk.desc || ""]], className: "t-hang" },
-  ]);
-  return {
-    cwd: "~/talks",
-    branch: null,
-    blocks: [
-      { cmd: "fetch talks/", out: [fact("talks", list.length), { segments: [[pad("places"), "t-key"], [[...new Set(list.map((talk) => talk.place.split(", ").pop()))].join(", ")]] }] },
-      { cmd: "git log --format='%ad  %s' talks/", out },
-      {
-        cmd: "ls photos/",
-        mount(host) {
-          const cards = list.map((talk) => ({ repo: talk.name, slug: talk.name, name: talk.name, description: talk.place, included: false, palette: [], note: talk.when }));
-          const archive = createArchive(host, cards, {
-            stats: {},
-            thumbs: Object.fromEntries(list.map((talk) => [talk.name, talk.photo])),
-            current: "",
-            viewport: buffer,
-            lightbox,
-            onPick(card) {
-              const talk = list.find((item) => item.name === card.slug);
-              if (talk?.url) window.open(talk.url, "_blank", "noopener");
-            },
-          });
-          return archive.destroy;
-        },
-      },
-    ],
-  };
-}
-
 function moreSpec() {
   const list = childrenOf("more").map((entry) => entry.data);
   const stars = list.reduce((sum, project) => sum + (project.stars || 0), 0);
@@ -559,7 +523,6 @@ function moreSpec() {
 
 function textOf(entry) {
   if (entry.kind === "work") return (content.work || []).map((item) => `${item.title} ${item.org || ""} ${item.desc || ""}`).join(" ");
-  if (entry.kind === "talks") return (content.talks || []).map((item) => `${item.name} ${item.place} ${item.desc || ""}`).join(" ");
   if (entry.kind === "more") return childrenOf("more").map((child) => `${child.data.repo} ${child.data.description || ""}`).join(" ");
   if (entry.kind === "project") return [entry.data.repo, entry.data.description, entry.data.language, entry.data.lines.join(" ")].join(" ");
   if (entry.kind === "about") return content.about.lines.join(" ");
@@ -574,7 +537,6 @@ function barView(entry) {
   }
   if (entry.kind === "themes") return [["THEMES", String(themes.length)], ["BUILT-IN", String(themes.filter((theme) => theme.included).length)]];
   if (entry.kind === "work") return [["ROLES", String((content.work || []).filter((item) => item.kind !== "talk").length)], ["SINCE", "2021"], ["NOW", "ALBY"]];
-  if (entry.kind === "talks") return [["TALKS", String((content.talks || []).length)], ["COUNTRIES", "4"], ["SINCE", "2022"]];
   if (entry.kind === "more") return [["PROJECTS", String(childrenOf("more").length)]];
   if (entry.kind === "stack") return [["LANGS", String(stack.languages.length)], ["TOOLS", String(stack.tools.length)], ["AI", String(stack.ai?.length ?? 0)]];
   return [["REPOS", fmt(snapshot.stars.repositoryCount)], ["STARS", fmt(snapshot.stars.total)], ["FOLLOWERS", fmt(snapshot.followers)]];
@@ -616,11 +578,6 @@ function open(entry) {
     winbar.textContent = orgs.length ? `work/ — ${orgs.join(" · ")}` : "work/";
     tabFile.textContent = "/work/";
     terminal.show(workSpec());
-    cleanup = () => terminal.destroy();
-  } else if (entry.kind === "talks") {
-    winbar.textContent = `talks/ — ${(content.talks || []).length} talks`;
-    tabFile.textContent = "/talks/";
-    terminal.show(talksSpec());
     cleanup = () => terminal.destroy();
   } else if (entry.kind === "more") {
     winbar.textContent = `more/ — ${childrenOf("more").length} projects`;
@@ -840,7 +797,7 @@ document.addEventListener("keydown", (event) => {
     wheel.commitNow();
     const { item } = wheel.current();
     if (openEntry?.parent === item.entry.id) open(item.entry);
-    if (openEntry?.kind === "more" || openEntry?.kind === "talks") (buffer.querySelector(".arc-card") || buffer).focus({ preventScroll: true });
+    if (openEntry?.kind === "more") (buffer.querySelector(".arc-card") || buffer).focus({ preventScroll: true });
     else if (openEntry?.kind !== "themes") buffer.focus({ preventScroll: true });
     closeDrawer();
   } else if (event.key === "Escape") closeDrawer();

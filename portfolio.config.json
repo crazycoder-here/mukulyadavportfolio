@@ -10,7 +10,7 @@
   },
   "about": {
     "bio": "First-year B.Tech CSE (AI & ML) student and Agentic AI Developer. Creator of ORBIT, an autonomous Agentic AI assistant with 110+ tools that understands spoken intent and carries out multi-step work across the desktop and the web.",
-    "extra": "Greater Noida, India \u00b7 AI Agents \u00b7 App & Web Development"
+    "extra": "Greater Noida, India · AI Agents · App & Web Development"
   },
   "links": [
     {
@@ -32,15 +32,15 @@
   ],
   "work": [
     {
-      "when": "10/2026 \u2013 present",
+      "when": "10/2026 – present",
       "title": "Agentic AI Developer",
       "org": "ORBIT",
       "where": "Personal project",
-      "desc": "Designing and building ORBIT, an autonomous Agentic AI assistant with 110+ tools \u2014 it understands spoken intent, plans the next step from what it sees, and acts through a DOM browser bridge and desktop tools.",
+      "desc": "Designing and building ORBIT, an autonomous Agentic AI assistant with 110+ tools — it understands spoken intent, plans the next step from what it sees, and acts through a DOM browser bridge and desktop tools.",
       "url": "https://github.com/crazycoder-here"
     },
     {
-      "when": "2026 \u2013 2030",
+      "when": "2026 – 2030",
       "title": "B.Tech CSE (AI & ML)",
       "org": "Galgotias University",
       "where": "Greater Noida",
@@ -50,9 +50,9 @@
   "projects": [
     {
       "name": "ORBIT",
-      "tag": "Agentic AI \u00b7 Python",
-      "desc": "An autonomous Agentic AI assistant with 110+ tools \u2014 speak the intent, ORBIT plans, acts, verifies, and reports the result.",
-      "long": "ORBIT is a self-built autonomous Agentic AI assistant for Windows with 110+ tools. A brain plans one step at a time from the live screen and page state, eyes verify what actually changed, and hands act through a DOM browser bridge and desktop tools \u2014 no keyword shortcuts and no false 'done'. It supports voice and typed commands, same-tab browser work, human-style voice fillers while it thinks, site memory, and learning from failed steps so the same mistake is not repeated.",
+      "tag": "Agentic AI · Python",
+      "desc": "An autonomous Agentic AI assistant with 110+ tools — speak the intent, ORBIT plans, acts, verifies, and reports the result.",
+      "long": "ORBIT is my flagship project: an autonomous Agentic AI assistant for Windows with 110+ tools, built to understand intent rather than match keywords. You speak or type what you want done; ORBIT plans the next step from the live screen and page state, acts through a DOM browser bridge and desktop tools, verifies what actually changed, and only then reports the result — never a false 'done'. Its architecture splits brain, eyes and hands: the brain replans from the real page after every step, so a banner, redirect or unexpected layout becomes a new plan instead of a dead end. It works in the tab you are already using, remembers how sites are structured, learns from failed steps so the same mistake is not repeated, and uses natural human-style voice fillers while it thinks so conversation never feels frozen. Safety is built in: sensitive fields stay walled, and irreversible actions wait for confirmation.",
       "githubRepo": "",
       "shots": [],
       "stack": [
@@ -77,7 +77,7 @@
         ],
         [
           "input",
-          "voice \u00b7 no wake word"
+          "voice · no wake word"
         ],
         [
           "since",
@@ -87,9 +87,9 @@
     },
     {
       "name": "BUGHUNTER",
-      "tag": "Agentic AI \u00b7 Security \u00b7 Python",
+      "tag": "Agentic AI · Security · Python",
       "desc": "An agentic bug-hunting tool that crawls in-scope sites, verifies findings, and reports them with evidence.",
-      "long": "BUGHUNTER is an agentic security tool built for legal, in-scope bug-bounty work. It plans a crawl, runs 29 verified checks, and only raises a finding with evidence such as a screenshot and a clear report \u2014 PLAN, WORK, REPORT. A verification layer filters false positives, and a chat dashboard shows the live feed as it works.",
+      "long": "BUGHUNTER is an agentic security tool built for legal, in-scope bug-bounty work and my college AI Impact Expo. Instead of spraying checks and drowning you in noise, it works in three phases — PLAN, WORK, REPORT. It plans a crawl of the target, runs 29 verified checks through the DOM, and raises a finding only with evidence: a screenshot, the exact location, and a clear explanation of why it matters. A verification layer re-checks every candidate finding to filter false positives before it reaches the report, and a chat-style dashboard shows the live feed while it works. Scope is a hard rule, not a suggestion: only authorised, in-scope targets are ever tested.",
       "githubRepo": "",
       "shots": [],
       "stack": [
@@ -119,9 +119,9 @@
     },
     {
       "name": "RIO / VELA",
-      "tag": "AI Messenger \u00b7 Android \u00b7 Swift",
-      "desc": "One voice agent for messaging across apps \u2014 speak the command, review the card, tap send.",
-      "long": "RIO (Android) and VELA (iOS, Swift Student Challenge 2027 entry) are one idea on two platforms: a voice-first AI messenger. Speak a command, the agent finds the person from your contacts, drafts the message in your tone, and shows a compact island card with recipient and message \u2014 you tap send, and it only ever shows 'Sent' when sending is genuinely verified. Contacts stay on the phone, and the agent itself never speaks; everything lives in the island.",
+      "tag": "AI Messenger · Android · Swift",
+      "desc": "One voice agent for messaging across apps — speak the command, review the card, tap send.",
+      "long": "RIO (Android) and VELA (iOS, my Swift Student Challenge 2027 entry) are one idea on two platforms: a voice-first AI messenger that removes the app-switching from sending a message. Speak a command in natural Hinglish — who it is for and what to say — and the agent finds the person from your phone contacts, drafts the message in your tone, and shows a compact island card with the recipient and message ready to review. One tap sends it, and the app only ever shows 'Sent' when sending is genuinely verified; handoffs are labelled honestly. The agent itself never speaks — everything lives quietly in the island — contacts stay on the device, and duplicate names are shown for you to choose instead of guessed.",
       "githubRepo": "",
       "shots": [],
       "stack": [
@@ -142,7 +142,7 @@
         ],
         [
           "platform",
-          "Android \u00b7 iOS"
+          "Android · iOS"
         ],
         [
           "input",
@@ -152,9 +152,9 @@
     },
     {
       "name": "JollyRx",
-      "tag": "Web Platform \u00b7 Zoho Creator \u00b7 Zoho Commerce",
-      "desc": "A B2B pharma manufacturing marketplace \u2014 certified plants listed as masked nodes, quote-only ordering.",
-      "long": "JollyRx connects pharma brands with certified third-party manufacturers without exposing plant identities: plants appear as masked nodes with dosage form, certification and MOQ, prices stay hidden, and buyers send quote requests (RFQs) instead of ordering. The Zoho Creator backend scores every lead automatically by order quantity and tracks demand on a dashboard; the storefront runs on Zoho Commerce in quote-only mode, and the landing page is wired to the live RFQ form and store.",
+      "tag": "Web Platform · Zoho Creator · Zoho Commerce",
+      "desc": "A B2B pharma manufacturing marketplace — certified plants listed as masked nodes, quote-only ordering.",
+      "long": "JollyRx is a B2B pharma manufacturing marketplace built for Jolly Healthcare. Pharma brands need certified third-party manufacturers, but plant identities and pricing are commercially sensitive — so JollyRx lists plants as masked nodes showing only dosage form, certification and minimum order quantity. There is no public price and no direct ordering: buyers send quote requests (RFQs), and the Zoho Creator backend scores every lead automatically by order quantity and tracks demand on a dashboard, so the team sees the strongest leads first. The storefront runs on Zoho Commerce in quote-only mode, and the landing page is wired directly to the live RFQ form and store. It is live today at jollyrx.vercel.app.",
       "githubRepo": "",
       "shots": [],
       "stack": [
@@ -189,9 +189,9 @@
     },
     {
       "name": "StayUp",
-      "tag": "App \u00b7 Supabase",
+      "tag": "App · Supabase",
       "desc": "A hostel attendance app with a live build and a Supabase backend.",
-      "long": "StayUp makes hostel attendance painless: mark and track attendance from the phone, backed by Supabase, shipped as a working app with a live web build.",
+      "long": "StayUp is a hostel attendance app with a live build and a Supabase backend. Hostel attendance is usually a paper register or a chaotic group chat; StayUp moves it to the phone — mark attendance, see who is in, and keep a clean record that can be checked later instead of argued about. The Supabase backend keeps the data synced and queryable, and the app has been through real testing cycles with student testers, which shaped the flow to be fast enough for a daily hostel routine. A live web build is available alongside the Android app.",
       "githubRepo": "",
       "shots": [],
       "stack": [
@@ -214,15 +214,15 @@
         ],
         [
           "platform",
-          "Android \u00b7 Web"
+          "Android · Web"
         ]
       ]
     },
     {
       "name": "Paper Trading Agent",
-      "tag": "Agentic AI \u00b7 Python",
-      "desc": "A multi-agent paper-trading system that learns from every simulated deal \u2014 no real money, ever.",
-      "long": "A paper-trading agent built from cooperating sub-agents: a trend agent, a news agent, a risk agent with veto power, and a learning agent that updates signal weights after every closed deal and remembers losing contexts so it does not repeat them. It consumes streaming tick data rather than snapshots, studies a past year of trend regimes, and enforces hard risk guards \u2014 position caps, daily-loss and drawdown halts, stop-loss and take-profit. Paper money only, with no broker connection and no live-trading switch.",
+      "tag": "Agentic AI · Python",
+      "desc": "A multi-agent paper-trading system that learns from every simulated deal — no real money, ever.",
+      "long": "The Paper Trading Agent is a multi-agent system that practises trading with simulated money so strategies can be judged honestly before real capital is ever at risk. Cooperating sub-agents divide the work: a trend agent reads momentum and market regime, a news agent scores headlines, a risk agent holds veto power over every trade, and a learning agent updates signal weights after every closed deal and remembers losing contexts so the same mistake is not repeated. It consumes streaming tick data rather than slow snapshots, studies a past year of trend regimes before acting, and enforces hard risk guards — position caps, daily-loss and drawdown halts, stop-loss and take-profit on every position, with fees and slippage modelled. It is paper-only by design: no broker connection, no live-trading switch, and its test suite passes 10/10.",
       "githubRepo": "",
       "shots": [],
       "stack": [
@@ -252,9 +252,9 @@
     },
     {
       "name": "Karcha Tracker",
-      "tag": "App \u00b7 Finance",
+      "tag": "App · Finance",
       "desc": "A personal expense tracker with clear monthly views of where the money goes.",
-      "long": "Karcha Tracker records everyday spending and rolls it up into monthly views, so the leaks in a budget are visible at a glance.",
+      "long": "Karcha Tracker is a personal expense tracker built around one question: where did the money actually go this month? Everyday spending is recorded in seconds and rolled up into clear monthly views, so small recurring leaks — the ones that quietly add up — become visible at a glance instead of at month-end. It is deliberately simple: no bloated budgeting system to maintain, just fast entry and an honest monthly picture you can act on.",
       "githubRepo": "",
       "shots": [],
       "stack": [],
@@ -279,7 +279,6 @@
       ]
     }
   ],
-  "talks": [],
   "wallRepos": [],
   "siteStack": [
     {
