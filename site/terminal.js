@@ -407,6 +407,7 @@ export function createTerminal(buffer, options) {
     const imgs = [make("img"), make("img")];
     for (const img of imgs) {
       img.decoding = "async";
+      img.loading = "lazy";
       img.draggable = false;
       img.alt = "";
       img.addEventListener("load", () => img.style.setProperty("--shot-dim", dimFor(img)));

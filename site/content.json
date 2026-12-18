@@ -1,6 +1,6 @@
 {
  "owner": "crazycoder-here",
- "fetchedAt": "2026-12-18T18:34:44.857Z",
+ "fetchedAt": "2026-12-18T18:40:02.876Z",
  "about": {
   "repo": "crazycoder-here",
   "lines": [
@@ -63,10 +63,18 @@
     "Faster Whisper",
     "Voice AI"
    ],
-   "images": [],
+   "images": [
+    {
+     "file": "shots/orbit.webp",
+     "source": "shots/orbit.webp",
+     "alt": "ORBIT screenshot 1",
+     "xray": false
+    }
+   ],
    "lines": [
     "# ORBIT",
     "",
+    "\u0001IMG0\u0001",
     "",
     "### An autonomous Agentic AI assistant with 110+ tools — speak the intent, ORBIT plans, acts, verifies, and reports the result.",
     "",
@@ -130,10 +138,18 @@
     "DOM Crawling",
     "Verification Layer"
    ],
-   "images": [],
+   "images": [
+    {
+     "file": "shots/bughunter.webp",
+     "source": "shots/bughunter.webp",
+     "alt": "BUGHUNTER screenshot 1",
+     "xray": false
+    }
+   ],
    "lines": [
     "# BUGHUNTER",
     "",
+    "\u0001IMG0\u0001",
     "",
     "### An agentic bug-hunting tool that crawls in-scope sites, verifies findings, and reports them with evidence.",
     "",
@@ -195,10 +211,18 @@
     "Speech Recognition",
     "On-device Contacts"
    ],
-   "images": [],
+   "images": [
+    {
+     "file": "shots/rio-vela.webp",
+     "source": "shots/rio-vela.webp",
+     "alt": "RIO / VELA screenshot 1",
+     "xray": false
+    }
+   ],
    "lines": [
     "# RIO / VELA",
     "",
+    "\u0001IMG0\u0001",
     "",
     "### One voice agent for messaging across apps — speak the command, review the card, tap send.",
     "",
@@ -264,10 +288,18 @@
     "HTML/CSS",
     "JavaScript"
    ],
-   "images": [],
+   "images": [
+    {
+     "file": "shots/jollyrx.webp",
+     "source": "shots/jollyrx.webp",
+     "alt": "JollyRx screenshot 1",
+     "xray": false
+    }
+   ],
    "lines": [
     "# JollyRx",
     "",
+    "\u0001IMG0\u0001",
     "",
     "### A B2B pharma manufacturing marketplace — certified plants listed as masked nodes, quote-only ordering.",
     "",
@@ -327,10 +359,18 @@
     "Supabase",
     "JavaScript"
    ],
-   "images": [],
+   "images": [
+    {
+     "file": "shots/stayup.webp",
+     "source": "shots/stayup.webp",
+     "alt": "StayUp screenshot 1",
+     "xray": false
+    }
+   ],
    "lines": [
     "# StayUp",
     "",
+    "\u0001IMG0\u0001",
     "",
     "### A hostel attendance app with a live build and a Supabase backend.",
     "",
@@ -389,10 +429,18 @@
     "Multi-agent Design",
     "Streaming Data"
    ],
-   "images": [],
+   "images": [
+    {
+     "file": "shots/paper-trading-agent.webp",
+     "source": "shots/paper-trading-agent.webp",
+     "alt": "Paper Trading Agent screenshot 1",
+     "xray": false
+    }
+   ],
    "lines": [
     "# Paper Trading Agent",
     "",
+    "\u0001IMG0\u0001",
     "",
     "### A multi-agent paper-trading system that learns from every simulated deal — no real money, ever.",
     "",
@@ -451,10 +499,18 @@
    ],
    "github": "https://github.com/crazycoder-here",
    "stack": [],
-   "images": [],
+   "images": [
+    {
+     "file": "shots/karcha-tracker.webp",
+     "source": "shots/karcha-tracker.webp",
+     "alt": "Karcha Tracker screenshot 1",
+     "xray": false
+    }
+   ],
    "lines": [
     "# Karcha Tracker",
     "",
+    "\u0001IMG0\u0001",
     "",
     "### A personal expense tracker with clear monthly views of where the money goes.",
     "",
